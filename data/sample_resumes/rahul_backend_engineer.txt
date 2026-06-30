@@ -1,0 +1,14 @@
+Rahul Verma
+Backend Engineer
+
+Summary:
+Backend engineer with 4 years of experience building Flask and FastAPI services. Strong in Python, PostgreSQL, REST API design, Docker, Git, and AWS deployments. Worked on document-processing workflows and internal automation tools.
+
+Experience:
+- Developed Flask APIs for candidate management and resume storage.
+- Created PostgreSQL schemas and optimized SQL queries.
+- Containerized services using Docker and deployed to AWS.
+
+Skills:
+Python, Flask, FastAPI, REST API, PostgreSQL, SQL, Docker, Git, AWS, CI/CD.
+

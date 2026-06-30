@@ -1,0 +1,15 @@
+Meera Iyer
+Machine Learning Engineer
+
+Summary:
+Machine learning engineer with 3 years of experience in NLP, text classification, ranking systems, and model evaluation. Built resume parsing prototypes with SpaCy, TF-IDF, scikit-learn, pandas, NumPy, and Flask APIs.
+
+Experience:
+- Built NLP pipelines for information extraction and candidate matching.
+- Developed TF-IDF and machine learning models for document ranking.
+- Created Flask REST APIs for model inference and analytics dashboards.
+- Used Docker and Git for repeatable deployment workflows.
+
+Skills:
+Python, machine learning, NLP, natural language processing, SpaCy, scikit-learn, sklearn, pandas, NumPy, Flask, REST API, SQL, Docker, Git.
+

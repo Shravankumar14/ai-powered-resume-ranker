@@ -1,0 +1,4 @@
+Rank,Candidate File,Final Score,TF-IDF Score,Skill Score,Keyword Score,Recommendation,Matched Skills,Missing Skills
+1,meera_machine_learning_engineer.txt,66.18,51.76,100.0,51.43,Review manually,"docker, flask, git, machine learning, nlp, numpy, pandas, python, rest api, scikit-learn, spacy, sql",
+2,rahul_backend_engineer.txt,26.01,12.22,50.0,28.57,Low match,"docker, flask, git, python, rest api, sql","machine learning, nlp, numpy, pandas, scikit-learn, spacy"
+3,ananya_data_analyst.txt,18.31,10.43,33.33,17.14,Low match,"numpy, pandas, python, sql","docker, flask, git, machine learning, nlp, rest api, scikit-learn, spacy"

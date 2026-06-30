@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Resume Ranker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <div class="intro">
+          <p class="eyebrow">HR Screening Tool</p>
+          <h1>AI Resume Ranker</h1>
+          <p>Upload candidate resumes, compare them with a job description, and export a ranked HR report.</p>
+        </div>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            <div class="alerts">
+              {% for category, message in messages %}
+                <p class="alert {{ category }}">{{ message }}</p>
+              {% endfor %}
+            </div>
+          {% endif %}
+        {% endwith %}
+
+        <form class="ranker-form" method="post" action="{{ url_for('rank') }}" enctype="multipart/form-data">
+          <label for="job_description">Job Description</label>
+          <textarea id="job_description" name="job_description" rows="12" required>{{ sample_job_description }}</textarea>
+
+          <div class="upload-row">
+            <div>
+              <label for="resumes">Resumes</label>
+              <input id="resumes" name="resumes" type="file" accept=".pdf,.txt,.docx,.doc" multiple required>
+            </div>
+            <button type="submit">Rank Candidates</button>
+          </div>
+        </form>
+      </section>
+
+      {% if results %}
+        <section class="results">
+          <div class="results-head">
+            <div>
+              <p class="eyebrow">Results</p>
+              <h2>Candidate Ranking</h2>
+            </div>
+            <a class="download" href="{{ url_for('download_report', filename=report_filename) }}">Download HR Report</a>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Candidate</th>
+                  <th>Score</th>
+                  <th>Recommendation</th>
+                  <th>Matched Skills</th>
+                  <th>Missing Skills</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for candidate in results %}
+                  <tr>
+                    <td>{{ candidate.rank }}</td>
+                    <td>{{ candidate.filename }}</td>
+                    <td>
+                      <span class="score">{{ candidate.score }}%</span>
+                      <small>TF-IDF {{ candidate.tfidf_score }}% | Skills {{ candidate.skill_score }}%</small>
+                    </td>
+                    <td>{{ candidate.recommendation }}</td>
+                    <td>{{ candidate.matched_skills | join(', ') or 'None' }}</td>
+                    <td>{{ candidate.missing_skills | join(', ') or 'None' }}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      {% endif %}
+    </main>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
+

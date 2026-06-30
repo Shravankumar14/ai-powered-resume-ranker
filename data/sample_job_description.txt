@@ -1,0 +1,17 @@
+Machine Learning Engineer
+
+We are hiring a Machine Learning Engineer to build NLP-powered products for HR analytics. The ideal candidate has strong Python experience, hands-on machine learning knowledge, and practical experience with SpaCy, scikit-learn, pandas, NumPy, Flask, REST APIs, SQL, Docker, and Git.
+
+Responsibilities:
+- Build and deploy machine learning models for text classification, ranking, and information extraction.
+- Create Flask APIs and data pipelines for resume analytics.
+- Work with TF-IDF, embeddings, NLP preprocessing, and model evaluation.
+- Collaborate with product and HR teams to make fair, explainable candidate screening tools.
+
+Requirements:
+- 2+ years of Python development.
+- Experience with NLP, machine learning, scikit-learn, SpaCy, pandas, and NumPy.
+- SQL database knowledge.
+- Docker and Git experience.
+- Strong communication and documentation skills.
+

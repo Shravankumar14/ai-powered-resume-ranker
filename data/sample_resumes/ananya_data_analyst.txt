@@ -1,0 +1,14 @@
+Ananya Sharma
+Data Analyst
+
+Summary:
+Data analyst with 3 years of experience in SQL, Excel, Power BI, Tableau, and Python. Built dashboards for sales, HR, and operations teams. Comfortable with pandas, NumPy, data cleaning, reporting automation, and stakeholder communication.
+
+Experience:
+- Created SQL reports for HR hiring funnels and employee performance tracking.
+- Built Power BI dashboards that reduced manual reporting work by 40%.
+- Used Python and pandas for data cleaning and exploratory analysis.
+
+Skills:
+Python, SQL, Excel, Power BI, Tableau, pandas, NumPy, data visualization, communication.
+
